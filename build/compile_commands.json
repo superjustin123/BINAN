@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/Users/yucai/LOCAL_DATA/CODE/bina/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++   -g -std=gnu++17 -o CMakeFiles/binance_price.dir/binance_price.cpp.o -c /Users/yucai/LOCAL_DATA/CODE/bina/binance_price.cpp",
+  "file": "/Users/yucai/LOCAL_DATA/CODE/bina/binance_price.cpp",
+  "output": "CMakeFiles/binance_price.dir/binance_price.cpp.o"
+}
+]
